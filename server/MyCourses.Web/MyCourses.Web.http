@@ -1,0 +1,6 @@
+@MyCourses.Web_HostAddress = http://localhost:5045
+
+GET {{MyCourses.Web_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
